@@ -1,4 +1,4 @@
-## Case Study
+# Case Study
 
 ***
 
@@ -29,5 +29,11 @@ The Lot Number? or Stock Code? as a Barcode.
 
 They requiring consultancy on the following:
 
-* 
-* Which Version of BarTender 
+* Whether to show the Lot Number or Stock Code as a Barcode on the labels?
+* Advice on which BarTender Version to install.
+* Label Automation setup so that a label is produced whenever a Purchase Order receipt takes place, front end of using ENet.
+* A manual reprint process to allow for the reprinting of previously printed labels which have failed.
+* A manual label print process with prompts to allow for adhoc labels to be produced for the already receipt Lots.
+
+
+  
