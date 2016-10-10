@@ -2,7 +2,7 @@
 
 ***
 
-**_ABC Limited are a Medical Device Manufacture and Distributor.  All of their incoming goods are Lot Traceable.  Some of their incoming goods are traceable and are also inspectable. _**
+**ABC Limited are a Medical Device Manufacture and Distributor.  All of their incoming goods are Lot Traceable.  Some of their incoming goods are traceable and are also inspectable. _**
 
 All of their Manufactured items are Lot Traceable without inspection (XXX)
 
