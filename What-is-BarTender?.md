@@ -1,1 +1,1 @@
-Welcome to the BarTender2016R3Training wiki!
+# BarTender is a Label Automation Solution created by a company called Saegul Scientific
