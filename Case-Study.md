@@ -22,7 +22,7 @@ The Goods In label is requested to contain:
 
 The GRN Number as a BarCode with the actually GRN Number Displayed
 The Purchase Order & Line as Text
-The receipt quantity as text
+The Stock Code, Description and Receipt quantity as text
 The current label number in relation to the total number of labels produced.
 The Lot Number? or Stock Code? as a Barcode.
 
@@ -34,6 +34,39 @@ They requiring consultancy on the following:
 * Label Automation setup so that a label is produced whenever a Purchase Order receipt takes place, front end of using ENet.
 * A manual reprint process to allow for the reprinting of previously printed labels which have failed.
 * A manual label print process with prompts to allow for adhoc labels to be produced for the already receipt Lots.
+
+They label the goods as they are delivered and generally have a high level of delivery accuracy and all deliveries forward scheduled.  All labels are required to be created regardless of whether the item is receipted into inspection or not.
+
+
+***
+
+# Job Receipt
+
+Job receipts come off 2 separate production lines, 1 production line is for large items, the other is for smaller items.
+
+Each line has a Zebra Printer attached, which produce various size labels.
+
+The Job Receipt label is requested to contain:
+
+The Job Number as a Barcode with the actual Job Number Displayed
+The Stock Code, Description and Receipt quantity as text
+The current label number in relation to the total number of labels produced.
+The Lot Number? or Stock Code? as a Barcode.
+
+
+They requiring consultancy on the following:
+
+* Whether to show the Lot Number or Stock Code as a Barcode on the labels?
+* A separate label depending on the production line the goods are produced on,  in this instance the job priority dictates the line.
+* Label Automation setup so that a label is produced whenever a Job receipt takes place, front end of using ENet.
+* A manual reprint process to allow for the reprinting of previously printed labels which have failed.
+* A manual label print process with prompts to allow for adhoc labels to be produced for the already receipt Lots.
+
+They label the manufactured stock as is it produced.  All labels are required to be created regardless of whether the item is receipted into inspection or not.
+
+
+***
+
 
 
   
