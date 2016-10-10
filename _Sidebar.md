@@ -1,1 +1,1 @@
-[BarTender 2016 R3](https://www.youtube.com/user/SeagullScientificInc)
+[BarTender 2016 R3 YouTube Videos](https://www.youtube.com/user/SeagullScientificInc)
