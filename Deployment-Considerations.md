@@ -1,7 +1,8 @@
-The implementation of Bartender is not restricted to just deciding what labels to produce and when.  There are other considerations that relate to the infrastructure requirements and physical layout.
+The implementation of Bartender is not restricted to just deciding what labels a business would like to produce and when.  There are other considerations that relate to the infrastructure requirements and physical layout.
 
- 
+* Label Types  (Direct Transfer/Thermal/Coated)
+* Printers & Drivers (Type/Size)
+* Physical Location of the Printing Equipment (Cold Area / Sealed Unit)
+* Connectivity (Wireless / Cabled / Belt Mounted)
+* Scanners (Bluetooth Scanners / Wedge Scanners / Mobile Scanners - TransLution)
 
-* Physical Location Identification (Warehouses / Racks / Bins)
-* Scanning Equipment
-* Printers & Drivers
