@@ -10,5 +10,5 @@ Both of these are 1D barcodes and we do not actively promote the use of 2D (Data
 
 ***
 
-### Adding a barcode control
+### Add a barcode control
 
