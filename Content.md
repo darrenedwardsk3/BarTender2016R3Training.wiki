@@ -4,7 +4,7 @@
 1. What is a Barcode
 1. BarTender Educational Resources
 1. Why Customers choose BarTender
-1. Selecting the right version of BarTender
+1. [Selecting the right version of BarTender](https://github.com/darrenedwardsk3/BarTender2016R3Training/wiki/Selecting-the-right-version-of-BarTender)
 1. Planning for a Site Deployment
 1. Physical Location Identification (Warehouses / Racks / Bins)
 1. Scanning Equipment
