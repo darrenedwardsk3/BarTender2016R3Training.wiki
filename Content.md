@@ -1,7 +1,7 @@
 ## Session 1 - Introduction 
 1. Introduction to BarTender 2016 R3
 1. What is BarTender
-1. What is a Barcode
+1. [What is a Barcode](https://en.wikipedia.org/wiki/Barcode)
 1. BarTender Educational Resources
 1. Why Customers choose BarTender
 1. [Selecting the right version of BarTender](https://github.com/darrenedwardsk3/BarTender2016R3Training/wiki/Selecting-the-right-version-of-BarTender)
