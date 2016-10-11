@@ -13,4 +13,4 @@ The username and password for all activities is:
 1. Navigate to the **Downloads** folder and navigate to **BT2016_R3_3094_Full_x64**
 2. Run the installation as an Administrator
 3. Review the licence agreement and accept all of the defaults
-1. If installing onto an application server and not a client, select to install the Seagul Licence Manager.
+1. If installing onto an application server and not a client, select to install the Seagul Licence Server.
