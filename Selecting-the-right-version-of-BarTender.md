@@ -3,9 +3,9 @@
 
 There are 4 Editions of Bartender:  Basic, Professional, Automation and Enterprise Automation.
 
-We always recommend and quote for **BarTender Automation edition**.  And advise the customer to licence the maximum number of concurrent Printers that the site will ever choose to print to.
+We always recommend and quote for **BarTender Automation edition** for the maximum number of concurrent printers.
 
-BarTender Automation is the first Edition that is licenced by printer and not by individual PC.
+BarTender Automation is the first Edition that is actually licenced by printer and not locked to an individual PC.
 
 
 
