@@ -5,7 +5,7 @@ The following features are deployed when installing BarTender 2016 R3 Automation
 * **Seagul Licence Server**
 * **Administration Console**
 * **Batch Maker**
-**History Explorer**
-**Integration Builder vs Commander**
-**Print Station**
-**Printer Maestro**
+* **History Explorer**
+* **Integration Builder vs Commander**
+* **Print Station**
+* **Printer Maestro**
