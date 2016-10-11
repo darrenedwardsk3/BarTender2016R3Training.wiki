@@ -38,7 +38,7 @@ Username: Student Password: Password1234
 ## Session 4 - Label Design
 1. Creating your first label
 2. Assigning Named Ranges
-1. Working with Barcodes
+1. [Working with barcodes](https://github.com/darrenedwardsk3/BarTender2016R3Training/wiki/Working-with-Barcodes)
 1. Adding a Database
 1. Adding a Prompt Filter
 1. Adding a Custom calculation using VB.
