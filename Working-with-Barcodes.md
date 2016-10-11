@@ -1,7 +1,7 @@
 There are many different [barcoding standards](https://en.wikipedia.org/wiki/Barcode).  The most common types deployed in manufacturing are:
 
-[Code 128](https://en.wikipedia.org/wiki/Code_128)
-[Code 3of9](https://en.wikipedia.org/wiki/Code_39)
+* [Code 128](https://en.wikipedia.org/wiki/Code_128)
+* [Code 3of9](https://en.wikipedia.org/wiki/Code_39)
 
 Code 3of9 is an uncompressed barcode and often distributed for free.  
 Code 128 is a compressed barcode which means that you can fit more information into it in relation to its presented size.
