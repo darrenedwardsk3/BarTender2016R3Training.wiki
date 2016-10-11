@@ -13,7 +13,7 @@
 ***
 
 ## Session 2 - Planning & Installation
-1. Prerequisite Service Accounts
+1. [Prerequisite Service Accounts](https://github.com/darrenedwardsk3/BarTender2016R3Training/wiki/Prerequisite-Service-Accounts)
 1. Installing BarTender 2016 R3
 1. Installed Features
 1. Printer Installation / Fonts / Templates
