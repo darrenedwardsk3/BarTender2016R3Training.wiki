@@ -12,3 +12,6 @@ Both of these are 1D barcodes and we do not actively promote the use of 2D (Data
 
 ### Add a barcode control
 
+1. On the Control Toolbar - Select the barcode icon dropdown
+1. Select Code 128 from the list of available barcodes
+1. Click the location on the label where you would like to place the barcode object
