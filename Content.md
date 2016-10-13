@@ -1,5 +1,5 @@
 ## Session 1 - Introduction 
-1. Introduction to BarTender 2016 R3
+1. [Introduction to BarTender 2016](https://github.com/darrenedwardsk3/BarTender2016R3Training/wiki/Introduction-to-BarTender-2016-R3)
 1. [Whats new in BarTender 2016](http://www.seagullscientific.com/media/101715/whats-new-in-bartender-2016.pdf)
 1. [What is a Barcode](https://en.wikipedia.org/wiki/Barcode)
 1. BarTender Educational Resources
